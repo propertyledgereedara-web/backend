@@ -1,0 +1,20 @@
+package com.tax.property.transaction.model;
+
+public enum AtoCategory {
+
+    RENTAL_INCOME,
+
+    INTEREST,
+    COUNCIL_RATES,
+    WATER_CHARGES,
+    INSURANCE,
+    REPAIRS_MAINTENANCE,
+    PROPERTY_MANAGEMENT_FEES,
+    BODY_CORPORATE,
+    ADVERTISING,
+    LEGAL_FEES,
+    BORROWING_EXPENSES,
+    DEPRECIATION,
+
+    OTHER
+}
